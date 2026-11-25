@@ -30,11 +30,11 @@ platform. The Windows installer also contains the full Xpress Workbench distribu
 | Linux (x86_64) | `xp<version>_linux_x86_64_setup.tar` |
 | Linux (ARM64) | `xp<version>_linux_aarch64_setup.tar` |
 
-Alternatively, the release downloads are available in the form of archives, with the same contents as the installers, except for Xpress Workbench. For Windows, a second archive (`_workbench.zip`) is provided that includes the full Workbench distribution.
+Alternatively, the release downloads are available in the form of archives, with the same contents as the installers, except for Xpress Workbench. For Windows, the archive is made available with `zip` and `tar.gz` formats (same contents), a second version of the archive (`_workbench.zip`) is provided that includes the full Workbench distribution.
 
 | Platform | File pattern (Archives) |
 |---|---|
-| Windows | `xp<version>_win_x86_64.zip`, `xp<version>_win_x86_64_workbench.zip` |
+| Windows | `xp<version>_win_x86_64.zip`, `xp<version>_win_x86_64.tar.gz`, `xp<version>_win_x86_64_workbench.zip` |
 | macOS (ARM) | `xp<version>_macos_arm64.tar.gz` |
 | Linux (x86_64) | `xp<version>_linux_x86_64.tar.gz` |
 | Linux (ARM64) | `xp<version>_linux_aarch64.tar.gz` |
